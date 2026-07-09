@@ -1,0 +1,13 @@
+# Secrets — never commit
+.env
+
+# Node
+node_modules/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Build/temp
+*.log
+tmp/
