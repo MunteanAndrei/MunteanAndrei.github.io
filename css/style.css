@@ -24,7 +24,7 @@
 
 * { margin: 0; padding: 0; box-sizing: border-box; }
 
-html { scroll-behavior: smooth; }
+/* NOTE: no `scroll-behavior: smooth` here — it fights Lenis (double smoothing) */
 
 body {
   background: var(--bg);
@@ -253,7 +253,6 @@ body.loaded .hero-hud { animation: fadeUp 1s var(--ease) 0.9s forwards; }
   border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
   padding: 18px 0;
   background: rgba(10, 14, 26, 0.5);
-  backdrop-filter: blur(6px);
 }
 .marquee-track {
   display: flex; align-items: center; gap: 44px;

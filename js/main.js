@@ -43,7 +43,7 @@
   /* ---------- Smooth scroll (Lenis) ---------- */
   var lenis = null;
   if (window.Lenis && !reduceMotion) {
-    lenis = new Lenis({ lerp: 0.09, wheelMultiplier: 1 });
+    lenis = new Lenis({ lerp: 0.16, wheelMultiplier: 1.25 });
     function raf(time) { lenis.raf(time); requestAnimationFrame(raf); }
     requestAnimationFrame(raf);
   }

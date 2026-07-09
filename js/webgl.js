@@ -17,7 +17,7 @@ if (canvas && !reduceMotion) {
 
   if (renderer) {
     const isMobile = window.innerWidth < 760;
-    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 1.5));
     renderer.setSize(window.innerWidth, window.innerHeight);
 
     const scene = new THREE.Scene();
@@ -48,7 +48,7 @@ if (canvas && !reduceMotion) {
     const uniforms = {
       uTime: { value: 0 },
       uMouse: { value: new THREE.Vector2(0, 0) },
-      uPixelRatio: { value: Math.min(window.devicePixelRatio, 2) },
+      uPixelRatio: { value: Math.min(window.devicePixelRatio, 1.5) },
       uColorA: { value: new THREE.Color('#22d3ee') },
       uColorB: { value: new THREE.Color('#8b5cf6') },
       uColorC: { value: new THREE.Color('#e879f9') }
@@ -127,7 +127,7 @@ if (canvas && !reduceMotion) {
       camera.aspect = window.innerWidth / window.innerHeight;
       camera.updateProjectionMatrix();
       renderer.setSize(window.innerWidth, window.innerHeight);
-      uniforms.uPixelRatio.value = Math.min(window.devicePixelRatio, 2);
+      uniforms.uPixelRatio.value = Math.min(window.devicePixelRatio, 1.5);
     });
 
     /* --- render loop (paused when out of view / tab hidden) --- */
