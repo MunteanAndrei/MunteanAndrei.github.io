@@ -1,6 +1,6 @@
 # andrei-emil muntean — portfolio
 
-Personal portfolio website of **Andrei-Emil Muntean**, Cloud Data Engineer (FinOps) at Continental.
+Personal portfolio website of **Andrei-Emil Muntean**, Cloud Platform Engineer (FinOps) at Continental.
 
 **Live:** [munteanandrei.github.io](https://munteanandrei.github.io)
 
