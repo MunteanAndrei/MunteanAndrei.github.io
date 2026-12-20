@@ -210,7 +210,11 @@
   function focusInquiry(serviceName, spendValue, prefillMessage) {
     if (inqService && serviceName) inqService.value = serviceName;
     if (inqSpend && spendValue) inqSpend.value = spendValue;
-    if (inqMessage && prefillMessage) inqMessage.value = prefillMessage;
+    if (inqMessage && prefillMessage) {
+      inqMessage.value = prefillMessage;
+      inqMessage.style.height = 'auto';
+      inqMessage.style.height = Math.max(128, inqMessage.scrollHeight + 4) + 'px';
+    }
 
     var contactSection = document.getElementById('contact');
     if (contactSection) contactSection.scrollIntoView({ behavior: 'smooth' });
@@ -239,7 +243,7 @@
         'Monthly cloud spend: ~€' + monthlyK + 'k/mo (' + profile.label + '). ' +
         'Interested in scoping a Cloud Cost & FinOps Audit and discussing quick-win savings + FOCUS cost allocation.';
 
-      focusInquiry('Cloud Cost & FinOps Audit (AWS/Azure)', spendBucket, prefill);
+      focusInquiry('Cloud Cost & FinOps Audit', spendBucket, prefill);
     });
   }
 
