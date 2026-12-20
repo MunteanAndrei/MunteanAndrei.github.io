@@ -600,15 +600,20 @@
                 </div>
               </div>
 
+              <div class="field">
+                <label for="inqService">Focus area</label>
+                <select id="inqService" name="service">
+                  <option value="Cloud Cost & FinOps Audit (AWS/Azure)">Cloud Cost &amp; FinOps Audit (AWS/Azure)</option>
+                  <option value="Cloud Data Pipeline & Automation">Cloud Data Pipeline &amp; Automation</option>
+                  <option value="Applied AI & Cloud Engineering">Applied AI &amp; Cloud Engineering</option>
+                  <option value="Advisory / Other B2B Engagement">Advisory / Other B2B Engagement</option>
+                </select>
+              </div>
+
               <div class="form-row-2">
                 <div class="field">
-                  <label for="inqService">Focus area</label>
-                  <select id="inqService" name="service">
-                    <option value="Cloud Cost & FinOps Audit (AWS/Azure)">Cloud Cost &amp; FinOps Audit (AWS/Azure)</option>
-                    <option value="Cloud Data Pipeline & Automation">Cloud Data Pipeline &amp; Automation</option>
-                    <option value="Applied AI & Cloud Engineering">Applied AI &amp; Cloud Engineering</option>
-                    <option value="Advisory / Other B2B Engagement">Advisory / Other B2B Engagement</option>
-                  </select>
+                  <label for="inqCompany">Company &amp; role (optional)</label>
+                  <input id="inqCompany" name="company" type="text" autocomplete="organization" placeholder="Acme SaaS — CTO / VP Eng" />
                 </div>
                 <div class="field">
                   <label for="inqSpend">Monthly cloud spend (optional)</label>
@@ -621,11 +626,6 @@
                     <option value="New build / N/A">New build / N/A</option>
                   </select>
                 </div>
-              </div>
-
-              <div class="field">
-                <label for="inqCompany">Company &amp; role (optional)</label>
-                <input id="inqCompany" name="company" type="text" autocomplete="organization" placeholder="Acme SaaS — CTO / VP Engineering" />
               </div>
 
               <div class="field">
