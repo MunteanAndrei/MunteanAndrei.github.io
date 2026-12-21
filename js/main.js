@@ -8,9 +8,8 @@
   /* ---------- Configuration (update these 2 URLs when ready) ---------- */
   var SITE_CONFIG = {
     email: 'muntean.andrei_emil@outlook.com',
-    // Paste your Cal.com or Calendly 15-min discovery call link here:
-    // e.g. 'https://cal.com/andrei-muntean/15min'
-    bookingUrl: '',
+    // Live Cal.com 15-min discovery call link:
+    bookingUrl: 'https://cal.com/muntean-andrei/15min',
     // Optional Formspree / Web3Forms endpoint for direct form submissions:
     // e.g. 'https://formspree.io/f/xxxxxxxx'
     formEndpoint: ''
