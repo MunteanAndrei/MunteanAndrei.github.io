@@ -3,12 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Andrei-Emil Muntean — Cloud Platform Engineer · FinOps</title>
-  <meta name="description" content="Cloud Platform Engineer (FinOps) at Continental. Consumption-based cost allocation and chargeback across AWS & Azure, cloud data pipelines, Terraform and applied machine learning." />
+  <title>Andrei-Emil Muntean — Cloud FinOps, Data &amp; AI Engineering (B2B)</title>
+  <meta name="description" content="Independent B2B Cloud FinOps, AWS/Azure Cost Optimization, Serverless Data Pipelines, and Applied AI Engineering for EU, UK &amp; US teams. FOCUS-ready cost allocation, Terraform IaC, and production cloud automation." />
   <meta name="author" content="Andrei-Emil Muntean" />
-  <meta property="og:title" content="Andrei-Emil Muntean — Cloud Platform Engineer · FinOps" />
-  <meta property="og:description" content="I build cloud platforms — and keep them accountable. FinOps · AWS · Azure · Python · Terraform." />
+  <meta property="og:title" content="Andrei-Emil Muntean — Cloud FinOps, Data &amp; AI Engineering" />
+  <meta property="og:description" content="Cut cloud waste and ship reliable AWS/Azure data &amp; AI systems. Fixed-scope FinOps audits, FOCUS chargeback models, and serverless pipelines." />
   <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://munteanandrei.github.io/" />
   <meta property="og:image" content="assets/img/portrait.png" />
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
 
@@ -20,372 +21,643 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Andrei-Emil Muntean",
-    "jobTitle": "Cloud Platform Engineer (FinOps)",
-    "worksFor": { "@type": "Organization", "name": "Continental" },
+    "@type": "ProfessionalService",
+    "name": "Andrei-Emil Muntean — Cloud FinOps & Engineering",
+    "url": "https://munteanandrei.github.io/",
     "email": "mailto:muntean.andrei_emil@outlook.com",
-    "address": { "@type": "PostalAddress", "addressLocality": "Timișoara", "addressCountry": "RO" },
-    "sameAs": [
-      "https://www.linkedin.com/in/andrei-emil-muntean-731001205/",
-      "https://github.com/MunteanAndrei"
-    ]
+    "areaServed": ["EU", "UK", "US"],
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Timișoara",
+      "addressCountry": "RO"
+    },
+    "serviceType": [
+      "Cloud FinOps & Cost Optimization Audit",
+      "AWS & Azure Cost Allocation and Chargeback (FOCUS)",
+      "Serverless Cloud Data Pipelines & Terraform Automation",
+      "Applied AI & Cloud ML Engineering"
+    ],
+    "founder": {
+      "@type": "Person",
+      "name": "Andrei-Emil Muntean",
+      "jobTitle": "Cloud Platform, FinOps & Data Engineer",
+      "sameAs": [
+        "https://www.linkedin.com/in/andrei-emil-muntean-731001205/",
+        "https://github.com/MunteanAndrei"
+      ]
+    }
   }
   </script>
-  <noscript><style>#preloader{display:none}
-    .reveal,.hero-title .line span,.hero-eyebrow,.hero-sub,.hero-cta,.hero-hud{opacity:1!important;transform:none!important;animation:none!important}
-  </style></noscript>
+  <noscript><style>.reveal{opacity:1!important;transform:none!important;}</style></noscript>
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-  <!-- Preloader -->
-  <div id="preloader" aria-hidden="true">
-    <div class="pre-inner">
-      <span class="pre-label mono" id="preLabel">// initializing data pipeline</span>
-      <span class="pre-count mono" id="preCount">0</span>
-      <div class="pre-bar"><i id="preBar"></i></div>
-    </div>
-  </div>
-
-  <!-- Custom cursor -->
-  <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
-  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
-
-  <!-- WebGL background -->
-  <canvas id="bg-canvas" aria-hidden="true"></canvas>
-
-  <!-- Navigation -->
+  <!-- ============ Navigation ============ -->
   <header class="nav" id="nav">
-    <a class="nav-logo mono" href="#top" data-scroll>AM<span class="grad-text">.</span></a>
-    <nav class="nav-links" aria-label="Primary">
-      <a href="#about" data-scroll>About</a>
-      <a href="#experience" data-scroll>Experience</a>
-      <a href="#projects" data-scroll>Projects</a>
-      <a href="#skills" data-scroll>Skills</a>
-      <a href="#contact" data-scroll>Contact</a>
-    </nav>
-    <a class="nav-cta magnetic" href="mailto:muntean.andrei_emil@outlook.com">Get in touch</a>
-    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">
-      <span></span><span></span>
-    </button>
+    <div class="container nav-inner">
+      <a class="nav-logo" href="#top" aria-label="Andrei-Emil Muntean Home">
+        <span class="logo-mark">AM<span class="logo-dot">.</span></span>
+        <span>Andrei Muntean</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#services" data-nav="services">Services</a>
+        <a href="#work" data-nav="work">Case Studies</a>
+        <a href="#process" data-nav="process">Process</a>
+        <a href="#background" data-nav="background">Background</a>
+        <a href="#contact" data-nav="contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a id="navBookBtn" class="btn btn-primary btn-sm" href="https://cal.com/muntean-andrei/15min" target="_blank" rel="noopener" data-booking-link>Book a 15-min call</a>
+      </div>
+
+      <button class="burger" id="burger" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
   </header>
 
-  <!-- Mobile menu -->
+  <!-- Mobile Navigation Drawer -->
   <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
-    <nav class="mobile-links">
-      <a href="#about" data-scroll><span class="mono mm-idx">01</span>About</a>
-      <a href="#experience" data-scroll><span class="mono mm-idx">02</span>Experience</a>
-      <a href="#projects" data-scroll><span class="mono mm-idx">03</span>Projects</a>
-      <a href="#skills" data-scroll><span class="mono mm-idx">04</span>Skills</a>
-      <a href="#contact" data-scroll><span class="mono mm-idx">05</span>Contact</a>
+    <nav class="mobile-links" aria-label="Mobile navigation">
+      <a href="#services"><span class="mono mm-idx">01</span>Services</a>
+      <a href="#work"><span class="mono mm-idx">02</span>Case Studies</a>
+      <a href="#process"><span class="mono mm-idx">03</span>Process</a>
+      <a href="#background"><span class="mono mm-idx">04</span>Background</a>
+      <a href="#contact"><span class="mono mm-idx">05</span>Contact</a>
     </nav>
-    <div class="mobile-menu-foot mono">
-      <a href="https://github.com/MunteanAndrei" target="_blank" rel="noopener">GitHub</a>
-      <a href="https://www.linkedin.com/in/andrei-emil-muntean-731001205/" target="_blank" rel="noopener">LinkedIn</a>
+    <div class="mobile-foot">
+      <a class="btn btn-accent" href="https://cal.com/muntean-andrei/15min" target="_blank" rel="noopener" data-booking-link>Book a 15-min discovery call</a>
+      <div class="mobile-socials mono">
+        <a href="mailto:muntean.andrei_emil@outlook.com">Email</a>
+        <a href="https://www.linkedin.com/in/andrei-emil-muntean-731001205/" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a href="https://github.com/MunteanAndrei" target="_blank" rel="noopener">GitHub ↗</a>
+      </div>
     </div>
   </div>
 
-  <main id="top">
-
+  <main id="main">
     <!-- ============ HERO ============ -->
-    <section class="hero">
-      <p class="hero-eyebrow mono">// Cloud Platform Engineer · FinOps</p>
-      <h1 class="hero-title">
-        <span class="line"><span>ANDREI-EMIL</span></span>
-        <span class="line outline"><span>MUNTEAN</span></span>
-      </h1>
-      <p class="hero-sub">I build cloud platforms — and keep them accountable.<br />
-        FinOps, cost allocation and data pipelines across <span class="grad-text">AWS &amp; Azure</span>.</p>
-      <div class="hero-cta">
-        <a href="#projects" class="btn btn-primary magnetic" data-scroll>View my work</a>
-        <a href="#contact" class="btn btn-ghost magnetic" data-scroll>Get in touch</a>
-      </div>
-      <div class="hero-hud mono" aria-hidden="true">
-        <span class="hud-item">TIMIȘOARA · 45.75°N 21.23°E</span>
-        <span class="hud-item hud-status"><i class="pulse"></i>CLOUD PLATFORM @ CONTINENTAL</span>
-        <span class="hud-item hud-scroll">SCROLL ↓</span>
-      </div>
-    </section>
+    <section id="top" class="hero">
+      <div class="container">
+        <p class="hero-eyebrow mono">Cloud FinOps · AWS &amp; Azure · Data &amp; Applied AI</p>
+        <h1 class="hero-title">
+          Cloud FinOps &amp; Engineering
+          <span class="muted-line">for predictable spend at scale.</span>
+        </h1>
+        <p class="hero-sub">
+          I'm <strong>Andrei-Emil Muntean</strong>. I help engineering and finance teams uncover hidden AWS &amp; Azure waste, implement <strong>FOCUS-aligned cost allocation and chargeback</strong>, and build automated cloud data &amp; AI pipelines with Terraform.
+        </p>
 
-    <!-- ============ MARQUEE ============ -->
-    <div class="marquee" aria-hidden="true">
-      <div class="marquee-track mono">
-        <span>AWS</span><i></i><span>AZURE</span><i></i><span>FINOPS</span><i></i><span>FOCUS</span><i></i><span>PYTHON</span><i></i><span>TERRAFORM</span><i></i><span>SPARK</span><i></i><span>ETL</span><i></i><span>SQL</span><i></i><span>QUICKSIGHT</span><i></i><span>DOCKER</span><i></i>
-        <span>AWS</span><i></i><span>AZURE</span><i></i><span>FINOPS</span><i></i><span>FOCUS</span><i></i><span>PYTHON</span><i></i><span>TERRAFORM</span><i></i><span>SPARK</span><i></i><span>ETL</span><i></i><span>SQL</span><i></i><span>QUICKSIGHT</span><i></i><span>DOCKER</span><i></i>
-      </div>
-    </div>
-
-    <!-- ============ ABOUT ============ -->
-    <section id="about" class="section">
-      <div class="section-head reveal">
-        <span class="sec-index mono">01 / ABOUT</span>
-        <h2 class="sec-title">Turning cloud chaos<br /><em class="grad-text">into clarity</em></h2>
-      </div>
-      <div class="about-grid">
-        <div class="about-media reveal">
-          <div class="portrait-wrap">
-            <img src="assets/img/portrait.png" alt="Portrait of Andrei-Emil Muntean" width="460" height="460" loading="lazy" />
-            <div class="portrait-ring" aria-hidden="true"></div>
-          </div>
+        <div class="hero-cta">
+          <a id="heroBookBtn" class="btn btn-accent" href="https://cal.com/muntean-andrei/15min" target="_blank" rel="noopener" data-booking-link>Book a 15-min discovery call</a>
+          <a id="heroServicesBtn" class="btn btn-ghost" href="#services">Explore B2B engagements</a>
         </div>
-        <div class="about-copy">
-          <p class="reveal">I'm Andrei — a cloud platform engineer based in Timișoara, Romania, with 4+ years of hands-on IT experience across networking, software testing, data engineering and cloud platforms. I care most about the point where <strong>engineering meets economics</strong>: making the cloud fast, transparent <em>and</em> affordable.</p>
-          <p class="reveal">Today I'm part of Continental's central cloud infrastructure team as a <strong>Cloud Platform Engineer (FinOps)</strong> — responsible for consumption-based cost allocation and chargeback across the company's multi-account AWS and Azure estate, working with FOCUS-formatted cost data and the FinOps Foundation framework.</p>
-          <p class="reveal">Before that I built an end-to-end AWS data pipeline for BMW at Cognizant Mobility with Terraform, Glue, Athena and QuickSight, and started out in carrier-grade IP networking at Nokia and Huawei. I hold an MSc in Data Engineering from Politehnica University of Timișoara, with applied machine-learning work including a GRU-based clinical prediction prototype trained on MIMIC-III.</p>
-          <div class="stats reveal">
-            <div class="stat"><span class="stat-num" data-count="4" data-suffix="+">0</span><span class="stat-label mono">years in tech</span></div>
-            <div class="stat"><span class="stat-num" data-count="3">0</span><span class="stat-label mono">cloud platforms</span></div>
-            <div class="stat"><span class="stat-num" data-count="7" data-suffix="+">0</span><span class="stat-label mono">data &amp; ML projects</span></div>
-            <div class="stat"><span class="stat-num" data-count="2">0</span><span class="stat-label mono">network certs</span></div>
+        <p class="hero-note mono">Select B2B engagements · Fixed-scope sprints &amp; retainers · EU (EET) with UK &amp; US East overlap</p>
+
+        <div class="proof-strip">
+          <div class="proof-item">
+            <span class="proof-kicker mono">Cloud Estate</span>
+            <span class="proof-val">AWS · Azure · GCP</span>
+          </div>
+          <div class="proof-item">
+            <span class="proof-kicker mono">FinOps Standards</span>
+            <span class="proof-val">FinOps Framework &amp; FOCUS</span>
+          </div>
+          <div class="proof-item">
+            <span class="proof-kicker mono">Delivery Model</span>
+            <span class="proof-val">Fixed-scope audits &amp; builds</span>
+          </div>
+          <div class="proof-item">
+            <span class="proof-kicker mono">Production Pedigree</span>
+            <span class="proof-val">Enterprise Automotive &amp; Telecom</span>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ============ EXPERIENCE ============ -->
-    <section id="experience" class="section">
-      <div class="section-head reveal">
-        <span class="sec-index mono">02 / EXPERIENCE</span>
-        <h2 class="sec-title">The journey<br /><em class="grad-text">so far</em></h2>
-      </div>
-
-      <div class="timeline">
-        <article class="tl-item reveal">
-          <div class="tl-period mono">Jul 2026 — Present</div>
-          <div class="tl-body">
-            <h3 class="tl-role">Cloud Platform Engineer <span class="grad-text">(FinOps)</span></h3>
-            <p class="tl-company mono">Continental Automotive Products · Central Cloud Platform — Timișoara, RO</p>
-            <ul class="tl-points">
-              <li>Responsible for consumption-based cost allocation and chargeback: shared costs (savings plans, networking, central development) are distributed through custom allocation logic and handed off to finance for invoicing.</li>
-              <li>Member of the central cloud platform team that provisions cloud access and base infrastructure across the company's multi-account AWS &amp; Azure estate.</li>
-              <li>Conducting a FinOps maturity self-assessment (FinOps Foundation framework) across Allocation, Architecting for Cloud, FinOps Tools &amp; Services, Reporting &amp; Analytics and Data Ingestion.</li>
-              <li>Working with FOCUS-formatted cost and usage data.</li>
-            </ul>
-            <div class="tags mono"><span>AWS</span><span>Azure</span><span>FinOps</span><span>FOCUS</span><span>Python</span></div>
+    <!-- ============ 01 / SERVICES ============ -->
+    <section id="services" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="sec-kicker mono">01 / B2B Services</span>
+            <h2 class="sec-title">Focused engagements built around measurable ROI.</h2>
           </div>
-        </article>
-
-        <article class="tl-item reveal">
-          <div class="tl-period mono">Sep 2025 — Jun 2026</div>
-          <div class="tl-body">
-            <h3 class="tl-role">Junior Data Engineer</h3>
-            <p class="tl-company mono">Cognizant Mobility Romania · BMW project — Timișoara, RO</p>
-            <ul class="tl-points">
-              <li>Built an end-to-end AWS data pipeline (SharePoint → Lambda → S3 → Glue → Athena → QuickSight) that automated a previously manual monthly incident report.</li>
-              <li>Implemented ingestion via the Microsoft Graph API into Amazon S3 and developed AWS Glue jobs for automated transformation.</li>
-              <li>Implemented cross-account data replication with AWS Lambda across four AWS accounts and configured cross-account Athena and QuickSight access.</li>
-              <li>Provisioned infrastructure with Terraform and configured GitHub Actions CI/CD for deployment and as a quality gate.</li>
-              <li>Applied S3 partitioning to improve Athena query performance and reduce scan costs; wrote complex analytical SQL.</li>
-              <li>Built a Playwright + pytest end-to-end UI test suite for the SharePoint data source, handling Microsoft SSO/MFA through stored authentication state.</li>
-            </ul>
-            <div class="tags mono"><span>AWS</span><span>Terraform</span><span>Glue</span><span>Athena</span><span>QuickSight</span><span>GitHub Actions</span></div>
-          </div>
-        </article>
-
-        <article class="tl-item reveal">
-          <div class="tl-period mono">Sep 2024 — Sep 2025</div>
-          <div class="tl-body">
-            <h3 class="tl-role">Junior Tester</h3>
-            <p class="tl-company mono">Cognizant Mobility Romania — Timișoara, RO</p>
-            <ul class="tl-points">
-              <li>Software testing role that preceded the move into data engineering within the same company.</li>
-            </ul>
-            <div class="tags mono"><span>Testing</span><span>Playwright</span><span>pytest</span></div>
-          </div>
-        </article>
-
-        <article class="tl-item reveal">
-          <div class="tl-period mono">Oct 2022 — Aug 2024</div>
-          <div class="tl-body">
-            <h3 class="tl-role">Student Intern — IP Network</h3>
-            <p class="tl-company mono">Nokia · part-time — Timișoara, RO</p>
-            <ul class="tl-points">
-              <li>Worked on IP networking fundamentals, routing protocols (IS-IS) and MPLS; obtained the Nokia Routing Specialist 1 (NRS1) certification.</li>
-              <li>Contributed to a network donation project for universities: designed network configurations, implemented the solution and wrote the documentation.</li>
-            </ul>
-            <div class="tags mono"><span>IS-IS</span><span>MPLS</span><span>NRS1</span></div>
-          </div>
-        </article>
-
-        <article class="tl-item reveal">
-          <div class="tl-period mono">Jul 2022 — Oct 2022</div>
-          <div class="tl-body">
-            <h3 class="tl-role">IP Network Academy</h3>
-            <p class="tl-company mono">Huawei</p>
-            <ul class="tl-points">
-              <li>Completed the networking academy and earned the HCIA-Datacom certification.</li>
-            </ul>
-            <div class="tags mono"><span>HCIA-Datacom</span></div>
-          </div>
-        </article>
-
-        <article class="tl-item reveal">
-          <div class="tl-period mono">Mar 2022 — Jun 2022</div>
-          <div class="tl-body">
-            <h3 class="tl-role">Web Development Academy</h3>
-            <p class="tl-company mono">The Access Group</p>
-            <ul class="tl-points">
-              <li>Front-end web development training focused on JavaScript and React.</li>
-            </ul>
-            <div class="tags mono"><span>JavaScript</span><span>React</span></div>
-          </div>
-        </article>
-      </div>
-
-      <div class="edu-grid">
-        <div class="edu-card reveal">
-          <span class="mono edu-tag">// education</span>
-          <h3>MSc — Data Engineering</h3>
-          <p>Faculty of Electronics, Telecommunications and IT · Politehnica University of Timișoara<br /><span class="mono dim">2024 — 2026</span></p>
+          <p class="sec-desc">Clear scopes, read-only start, and production-grade handoff — designed for lean engineering orgs that need results without a 6-month hiring cycle.</p>
         </div>
-        <div class="edu-card reveal">
-          <span class="mono edu-tag">// education</span>
-          <h3>BSc — Electronics, Telecom &amp; IT</h3>
-          <p>Faculty of Electronics, Telecommunications and IT · Politehnica University of Timișoara · taught in English<br /><span class="mono dim">2020 — 2024</span></p>
+
+        <div class="services-grid">
+          <!-- Flagship Service 01 -->
+          <article class="service-card featured reveal">
+            <div>
+              <div class="service-meta">
+                <span class="service-num mono">01 · FLAGSHIP</span>
+                <span class="service-tag mono">2–3 Week Sprint</span>
+              </div>
+              <h3>Cloud Cost &amp; FinOps Audit (AWS &amp; Azure)</h3>
+              <p class="service-lead">Turn opaque multi-account cloud bills into a prioritized savings roadmap and finance-ready cost attribution.</p>
+              <ul class="service-list">
+                <li>Spend &amp; utilization review across AWS and/or Azure (idle resources, oversized compute/storage, Athena/S3 scan waste, Savings Plans &amp; RI gaps)</li>
+                <li>FinOps Maturity Assessment mapped to the FinOps Foundation Framework</li>
+                <li>FOCUS-ready cost &amp; usage data model with tagging and shared-cost chargeback/showback rules</li>
+                <li>Prioritized engineering &amp; finance action plan with quick-win IaC/policy recommendations</li>
+              </ul>
+            </div>
+            <div class="service-foot">
+              <p class="service-fit"><strong>Best for:</strong> SaaS scale-ups &amp; mid-market teams spending €10k–€250k+/mo on AWS or Azure.</p>
+              <button type="button" class="btn-link" id="svcFinopsBtn" data-service="Cloud Cost & FinOps Audit">Request a FinOps audit <span aria-hidden="true">→</span></button>
+            </div>
+          </article>
+
+          <!-- Service 02 -->
+          <article class="service-card reveal">
+            <div>
+              <div class="service-meta">
+                <span class="service-num mono">02 · DATA &amp; AUTOMATION</span>
+                <span class="service-tag mono">3–6 Week Build</span>
+              </div>
+              <h3>Cloud Data Pipelines &amp; Reporting Automation</h3>
+              <p class="service-lead">Replace brittle spreadsheets and manual monthly reporting with automated, cost-efficient serverless cloud pipelines.</p>
+              <ul class="service-list">
+                <li>End-to-end AWS/GCP pipelines (API/Graph ingestion, Lambda, Glue, S3/Parquet/Iceberg, Athena, QuickSight or Power BI)</li>
+                <li>Cross-account data replication, IAM boundaries, and S3 partitioning to minimize query scan costs</li>
+                <li>Reproducible Terraform IaC, GitHub Actions CI/CD quality gates, and automated E2E tests</li>
+              </ul>
+            </div>
+            <div class="service-foot">
+              <p class="service-fit"><strong>Best for:</strong> Ops, finance, or product teams stuck assembling recurring reports manually.</p>
+              <button type="button" class="btn-link" id="svcPipelineBtn" data-service="Cloud Data Pipeline & Automation">Scope a data pipeline <span aria-hidden="true">→</span></button>
+            </div>
+          </article>
+
+          <!-- Service 03 -->
+          <article class="service-card reveal">
+            <div>
+              <div class="service-meta">
+                <span class="service-num mono">03 · APPLIED AI &amp; CLOUD</span>
+                <span class="service-tag mono">Sprint or Advisory</span>
+              </div>
+              <h3>Applied AI Systems &amp; AI-Cost Engineering</h3>
+              <p class="service-lead">Move practical ML &amp; AI workflows out of notebooks and into reliable cloud services with built-in cost guardrails.</p>
+              <ul class="service-list">
+                <li>Cloud-backed Python/FastAPI ML &amp; AI services deployed on AWS Serverless or GCP Cloud Run</li>
+                <li>Clean data ingestion &amp; analytics foundations so AI workflows query governed business data</li>
+                <li>Usage attribution, unit-cost visibility, and cloud architecture reviews for AI &amp; data workloads</li>
+              </ul>
+            </div>
+            <div class="service-foot">
+              <p class="service-fit"><strong>Best for:</strong> Founders &amp; tech leads turning AI/ML pilots into dependable production features.</p>
+              <button type="button" class="btn-link" id="svcAiBtn" data-service="Applied AI & Cloud Engineering">Discuss an AI / cloud build <span aria-hidden="true">→</span></button>
+            </div>
+          </article>
+        </div>
+
+        <!-- Interactive FinOps Savings Estimator -->
+        <div class="estimator reveal" aria-labelledby="estHeading">
+          <div>
+            <span class="est-kicker mono">Interactive Benchmark · FinOps ROI Check</span>
+            <h3 id="estHeading">Estimate your recoverable cloud waste</h3>
+            <p class="est-intro">See a conservative annual savings range based on your monthly AWS/Azure bill and current FinOps visibility level.</p>
+
+            <div class="est-control">
+              <div class="est-label-row">
+                <label class="est-label" for="spendSlider">Monthly AWS / Azure Spend</label>
+                <span class="est-spend-readout" id="spendReadout">€40,000 / mo</span>
+              </div>
+              <input id="spendSlider" class="est-slider" type="range" min="10" max="250" step="5" value="40" aria-describedby="estDisclaimer" />
+              <div class="est-scale mono">
+                <span>€10k</span>
+                <span>€75k</span>
+                <span>€150k</span>
+                <span>€250k+</span>
+              </div>
+            </div>
+
+            <div class="est-control">
+              <span class="est-label" style="display:block; margin-bottom:10px;">Current FinOps Visibility</span>
+              <div class="maturity-group" id="maturityGroup" role="radiogroup" aria-label="Current FinOps maturity">
+                <button type="button" class="maturity-btn active" data-maturity="low" role="radio" aria-checked="true">
+                  Ad-hoc spend
+                  <span>Minimal tagging &amp; reviews</span>
+                </button>
+                <button type="button" class="maturity-btn" data-maturity="mid" role="radio" aria-checked="false">
+                  Basic visibility
+                  <span>Some alerts, no chargeback</span>
+                </button>
+                <button type="button" class="maturity-btn" data-maturity="high" role="radio" aria-checked="false">
+                  Multi-account scale
+                  <span>Needs FOCUS &amp; unit costs</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="est-output">
+            <div>
+              <span class="est-out-label mono">Estimated Annual Recoverable Spend</span>
+              <div class="est-out-figure" id="estAnnualRange">€86k – €134k / yr</div>
+              <p class="est-out-sub" id="estMonthlySub">Approx. €7.2k – €11.2k/mo (18%–28% typical waste range)</p>
+            </div>
+
+            <div class="est-rec" id="estRecBox">
+              <strong>Recommended starting scope: 2-Week Cloud Cost &amp; FinOps Audit</strong>
+              Quick-win waste cleanup + tagging &amp; allocation blueprint so the audit pays for itself in the first quarter.
+            </div>
+
+            <button type="button" id="estApplyBtn" class="btn btn-primary">Use this estimate in inquiry →</button>
+            <p class="est-disclaimer" id="estDisclaimer">Illustrative benchmark only (based on typical FinOps Foundation waste ranges). Actual savings are verified during read-only discovery.</p>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- ============ PROJECTS ============ -->
-    <section id="projects" class="section">
-      <div class="section-head reveal">
-        <span class="sec-index mono">03 / PROJECTS</span>
-        <h2 class="sec-title">Selected<br /><em class="grad-text">work</em></h2>
-      </div>
-
-      <div class="projects-grid">
-        <a class="project-card reveal" href="https://github.com/MunteanAndrei/disertatie-ai-medical" target="_blank" rel="noopener">
-          <span class="pc-index mono">01</span>
-          <div class="pc-top"><h3>MedAI — Clinical Prediction Prototype</h3><span class="pc-arrow" aria-hidden="true">↗</span></div>
-          <p>MSc dissertation (2026): GRU-based diagnostic prediction model trained on MIMIC-III (46,500 patients, PhysioNet credentialed access), plus tabular risk classifiers (XGBoost, Logistic Regression, Random Forest). Served through a Flask web prototype backed by Supabase, deployed on Railway.</p>
-          <div class="tags mono"><span>PyTorch</span><span>GRU</span><span>XGBoost</span><span>Flask</span><span>Supabase</span></div>
-        </a>
-
-        <a class="project-card reveal" href="https://github.com/MunteanAndrei/event-aggregator-cloud-project" target="_blank" rel="noopener">
-          <span class="pc-index mono">02</span>
-          <div class="pc-top"><h3>Event Aggregator — Cloud Microservices</h3><span class="pc-arrow" aria-hidden="true">↗</span></div>
-          <p>Microservice web app that scrapes and aggregates public events behind REST APIs with city &amp; category filtering. Docker Compose + PostgreSQL locally, deployed to GCP with Cloud Run and Firestore.</p>
-          <div class="tags mono"><span>GCP</span><span>Cloud Run</span><span>Docker</span><span>PostgreSQL</span></div>
-        </a>
-
-        <div class="project-card reveal">
-          <span class="pc-index mono">03</span>
-          <div class="pc-top"><h3>Common Crawl at Scale — PySpark</h3></div>
-          <p>End-to-end Apache Spark pipeline (2025) converting Common Crawl WARC archives into optimized Parquet, with NLP clustering via TF-IDF + KMeans on Spark MLlib.</p>
-          <div class="tags mono"><span>Spark</span><span>Parquet</span><span>MLlib</span></div>
+    <!-- ============ 02 / CASE STUDIES ============ -->
+    <section id="work" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="sec-kicker mono">02 / Case Studies &amp; Technical Proof</span>
+            <h2 class="sec-title">Real infrastructure, not slideware.</h2>
+          </div>
+          <p class="sec-desc">Selected enterprise platform work and production-style cloud &amp; ML systems — structured by problem, architecture, and business outcome.</p>
         </div>
 
-        <div class="project-card reveal">
-          <span class="pc-index mono">04</span>
-          <div class="pc-top"><h3>HR Analytics — Machine Learning Workflow</h3></div>
-          <p>Decision Tree classifier with 10-fold stratified cross-validation reaching 78.2% accuracy on an imbalanced dataset (2025). K-Means clustering (k=3, k=5) evaluated with the Davies–Bouldin index and Power BI dashboards for interpretation.</p>
-          <div class="tags mono"><span>scikit-learn</span><span>K-Means</span><span>Power BI</span></div>
+        <div class="cases-list">
+          <!-- Case Study 01 -->
+          <article class="case-card reveal">
+            <div>
+              <span class="case-eyebrow mono">Case Study 01 · Enterprise Cloud FinOps</span>
+              <h3>Multi-Account Cost Allocation &amp; FOCUS Chargeback</h3>
+              <p class="case-context">Central Cloud Infrastructure · Multi-Account AWS &amp; Azure Estate (Automotive Enterprise)</p>
+              <div class="case-tags mono">
+                <span>AWS</span>
+                <span>Azure</span>
+                <span>FOCUS Spec</span>
+                <span>FinOps Framework</span>
+                <span>Python</span>
+              </div>
+            </div>
+            <div class="case-details">
+              <div class="case-row">
+                <span class="case-key mono">Problem</span>
+                <p class="case-val">Shared cloud expenses — including Savings Plans, central networking, and platform development — were difficult to attribute accurately to consuming teams for internal finance invoicing.</p>
+              </div>
+              <div class="case-row">
+                <span class="case-key mono">Architecture</span>
+                <p class="case-val">Built and operated <strong>consumption-based cost allocation and chargeback logic</strong> on <strong>FOCUS-formatted</strong> cost and usage datasets across AWS and Azure, alongside a FinOps Foundation maturity assessment spanning Allocation, Ingestion, Reporting, Tools, and Cloud Architecture.</p>
+              </div>
+              <div class="case-row">
+                <span class="case-key mono">Outcome</span>
+                <p class="case-val">Delivered repeatable, finance-ready chargeback outputs for invoicing and an objective multi-capability FinOps maturity baseline to guide platform governance.</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Case Study 02 -->
+          <article class="case-card reveal">
+            <div>
+              <span class="case-eyebrow mono">Case Study 02 · Serverless AWS Data Engineering</span>
+              <h3>Cross-Account Automated Reporting Pipeline</h3>
+              <p class="case-context">Tier-1 Automotive OEM Engagement · Delivered via Cognizant Mobility</p>
+              <div class="case-tags mono">
+                <span>AWS Lambda</span>
+                <span>S3 / Glue / Athena</span>
+                <span>QuickSight</span>
+                <span>Terraform</span>
+                <span>GitHub Actions</span>
+                <span>Playwright</span>
+              </div>
+            </div>
+            <div class="case-details">
+              <div class="case-row">
+                <span class="case-key mono">Problem</span>
+                <p class="case-val">A recurring monthly incident report depended on manual extraction from SharePoint and manual aggregation across isolated business environments — slow, repetitive, and brittle.</p>
+              </div>
+              <div class="case-row">
+                <span class="case-key mono">Architecture</span>
+                <p class="case-val">Built an end-to-end serverless AWS pipeline (<strong>Microsoft Graph API → Lambda → S3 → AWS Glue → Athena → QuickSight</strong>) with Lambda cross-account replication across <strong>four AWS accounts</strong>, S3 partitioning, Terraform IaC, GitHub Actions CI/CD quality gates, and Playwright + pytest E2E tests handling SSO/MFA.</p>
+              </div>
+              <div class="case-row">
+                <span class="case-key mono">Outcome</span>
+                <p class="case-val">Eliminated the manual monthly reporting workflow, reduced Athena query scan costs through S3 partitioning, and standardized automated deployments across accounts.</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Case Study 03 -->
+          <article class="case-card reveal">
+            <div>
+              <span class="case-eyebrow mono">Case Study 03 · Cloud Microservices &amp; Applied AI</span>
+              <h3>End-to-End ML Deployment &amp; Cloud Data Services</h3>
+              <p class="case-context">Applied AI &amp; Cloud Architecture · Open-Source &amp; MSc Research Builds</p>
+              <div class="case-tags mono">
+                <span>GCP Cloud Run</span>
+                <span>PyTorch / GRU</span>
+                <span>XGBoost</span>
+                <span>PySpark</span>
+                <span>Docker</span>
+                <span>Supabase</span>
+              </div>
+              <div class="case-links">
+                <a class="btn-link" href="https://github.com/MunteanAndrei/disertatie-ai-medical" target="_blank" rel="noopener">MedAI repo ↗</a>
+                <a class="btn-link" href="https://github.com/MunteanAndrei/event-aggregator-cloud-project" target="_blank" rel="noopener">GCP Microservices repo ↗</a>
+              </div>
+            </div>
+            <div class="case-details">
+              <div class="case-row">
+                <span class="case-key mono">Problem</span>
+                <p class="case-val">Most applied ML models and data scrapers stall inside local notebooks instead of running as maintainable, API-backed cloud applications.</p>
+              </div>
+              <div class="case-row">
+                <span class="case-key mono">Architecture</span>
+                <p class="case-val">Shipped <strong>MedAI</strong> (GRU clinical prediction model trained on ~46,500 MIMIC-III patients + XGBoost/Random Forest served via Flask + Supabase) and a containerized <strong>GCP Event Aggregator</strong> (REST API microservices running on Cloud Run + Firestore + PostgreSQL).</p>
+              </div>
+              <div class="case-row">
+                <span class="case-key mono">Outcome</span>
+                <p class="case-val">Demonstrated full-stack cloud execution — from raw data preprocessing and PyTorch/Spark modeling to containerized API deployment and persistent cloud storage.</p>
+              </div>
+            </div>
+          </article>
         </div>
 
-        <div class="project-card reveal">
-          <span class="pc-index mono">05</span>
-          <div class="pc-top"><h3>Medical Image Classification — CNN</h3></div>
-          <p>CNN pipeline (2024) classifying breast ultrasound images (normal / benign / malignant) at 88% test accuracy, evaluated with precision, recall, F1 and confusion matrix, with cross-validation and Grad-CAM interpretability.</p>
-          <div class="tags mono"><span>PyTorch</span><span>CNN</span><span>Grad-CAM</span></div>
-        </div>
+        <!-- Secondary Open-Source & Data Engineering Proof Strip -->
+        <div class="repos-bar reveal">
+          <a class="repo-mini" href="https://github.com/MunteanAndrei/disertatie-ai-medical" target="_blank" rel="noopener">
+            <div>
+              <div class="repo-mini-top">
+                <h4>MedAI — Clinical ML Prototype</h4>
+                <span class="repo-arrow" aria-hidden="true">↗</span>
+              </div>
+              <p>GRU + tabular ensemble (XGBoost, RF) trained on MIMIC-III (~46.5k patients) and exposed via Flask + Supabase.</p>
+            </div>
+            <span class="repo-mini-stack mono">PyTorch · XGBoost · Flask · Supabase</span>
+          </a>
 
-        <div class="project-card reveal">
-          <span class="pc-index mono">06</span>
-          <div class="pc-top"><h3>Real-Time Computer Vision — YOLOv8</h3></div>
-          <p>Bachelor thesis (2024): custom-trained YOLOv8 model for real-time object, shape and color detection, deployed as an inference pipeline with OpenCV + Kivy.</p>
-          <div class="tags mono"><span>YOLOv8</span><span>OpenCV</span><span>Kivy</span></div>
-        </div>
+          <a class="repo-mini" href="https://github.com/MunteanAndrei/event-aggregator-cloud-project" target="_blank" rel="noopener">
+            <div>
+              <div class="repo-mini-top">
+                <h4>GCP Cloud Microservices</h4>
+                <span class="repo-arrow" aria-hidden="true">↗</span>
+              </div>
+              <p>Multi-service event ingestion &amp; filtering APIs with Docker Compose locally and serverless GCP Cloud Run + Firestore.</p>
+            </div>
+            <span class="repo-mini-stack mono">GCP · Cloud Run · Firestore · Docker</span>
+          </a>
 
-        <div class="project-card reveal">
-          <span class="pc-index mono">07</span>
-          <div class="pc-top"><h3>IoT Real-Time Data Platform</h3></div>
-          <p>Live telemetry pipeline: MQTT → Node-RED → InfluxDB, enriched with a weather API for rule-based automation and monitored through Grafana dashboards.</p>
-          <div class="tags mono"><span>MQTT</span><span>Node-RED</span><span>InfluxDB</span><span>Grafana</span></div>
+          <div class="repo-mini">
+            <div>
+              <div class="repo-mini-top">
+                <h4>Common Crawl PySpark Pipeline</h4>
+              </div>
+              <p>Large-scale Apache Spark ETL converting raw WARC web archives into optimized Parquet with Spark MLlib TF-IDF + KMeans clustering.</p>
+            </div>
+            <span class="repo-mini-stack mono">Apache Spark · Parquet · MLlib · NLP</span>
+          </div>
         </div>
-      </div>
-
-      <div class="projects-more reveal">
-        <a class="btn btn-ghost magnetic" href="https://github.com/MunteanAndrei" target="_blank" rel="noopener">More on GitHub ↗</a>
       </div>
     </section>
 
-    <!-- ============ SKILLS ============ -->
-    <section id="skills" class="section">
-      <div class="section-head reveal">
-        <span class="sec-index mono">04 / SKILLS</span>
-        <h2 class="sec-title">Stack &amp;<br /><em class="grad-text">capabilities</em></h2>
-      </div>
+    <!-- ============ 03 / PROCESS ============ -->
+    <section id="process" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="sec-kicker mono">03 / How We Work Together</span>
+            <h2 class="sec-title">Simple, low-risk B2B execution.</h2>
+          </div>
+          <p class="sec-desc">Structured for busy founders, CTOs, and platform leads who want transparent deliverables and minimal management overhead.</p>
+        </div>
 
-      <div class="skills-grid">
-        <div class="skill-group reveal">
-          <h3 class="mono">// finops</h3>
-          <div class="chips"><span>FinOps Framework</span><span>Maturity Assessment</span><span>Cost Allocation</span><span>Chargeback</span><span>FOCUS Specification</span></div>
-        </div>
-        <div class="skill-group reveal">
-          <h3 class="mono">// cloud</h3>
-          <div class="chips"><span>AWS S3</span><span>AWS Glue</span><span>Athena</span><span>Lambda</span><span>QuickSight</span><span>IAM</span><span>Cross-account</span><span>Azure</span><span>GCP</span><span>Cloud Run</span><span>Firestore</span></div>
-        </div>
-        <div class="skill-group reveal">
-          <h3 class="mono">// data engineering</h3>
-          <div class="chips"><span>ETL pipelines</span><span>Data modeling</span><span>S3 partitioning</span><span>Parquet</span><span>Apache Iceberg</span><span>Microsoft Graph API</span></div>
-        </div>
-        <div class="skill-group reveal">
-          <h3 class="mono">// big data &amp; streaming</h3>
-          <div class="chips"><span>Apache Spark</span><span>Hadoop</span><span>BigQuery</span><span>MQTT</span><span>Node-RED</span><span>InfluxDB</span></div>
-        </div>
-        <div class="skill-group reveal">
-          <h3 class="mono">// machine learning</h3>
-          <div class="chips"><span>GRU / RNN</span><span>CNN</span><span>XGBoost</span><span>Random Forest</span><span>Logistic Regression</span><span>Clustering</span><span>Cross-validation</span><span>Grad-CAM</span></div>
-        </div>
-        <div class="skill-group reveal">
-          <h3 class="mono">// infrastructure</h3>
-          <div class="chips"><span>Terraform</span><span>GitHub Actions</span><span>Docker</span><span>Git</span><span>Linux</span></div>
-        </div>
-        <div class="skill-group reveal">
-          <h3 class="mono">// programming</h3>
-          <div class="chips"><span>Python</span><span>pandas</span><span>PySpark</span><span>PyTorch</span><span>scikit-learn</span><span>SQL</span><span>C++</span></div>
-        </div>
-        <div class="skill-group reveal">
-          <h3 class="mono">// testing &amp; backend</h3>
-          <div class="chips"><span>Playwright</span><span>pytest</span><span>Flask</span><span>FastAPI</span><span>Supabase</span></div>
-        </div>
-        <div class="skill-group reveal">
-          <h3 class="mono">// visualization</h3>
-          <div class="chips"><span>QuickSight</span><span>Power BI</span><span>Grafana</span></div>
-        </div>
-      </div>
+        <div class="process-grid">
+          <div class="step-card reveal">
+            <span class="step-num mono">STEP 01</span>
+            <h3>15-Min Fit Call</h3>
+            <p>We review your cloud setup, cost pain points, or automation bottleneck. If I'm not the right fit, I'll tell you directly.</p>
+          </div>
 
-      <div class="certs reveal mono">
-        <span class="cert"><i class="pulse"></i>Nokia Routing Specialist 1 (NRS1)</span>
-        <span class="cert"><i class="pulse"></i>Huawei HCIA-Datacom</span>
+          <div class="step-card reveal">
+            <span class="step-num mono">STEP 02</span>
+            <h3>Fixed Scope in 48h</h3>
+            <p>You receive a clear 1-page proposal with exact deliverables, timeline, access requirements, and flat fee (or retainer).</p>
+          </div>
+
+          <div class="step-card reveal">
+            <span class="step-num mono">STEP 03</span>
+            <h3>Least-Privilege Delivery</h3>
+            <p>Work starts with read-only billing/cloud access under NDA, with concise weekly async updates and zero surprise scope creep.</p>
+          </div>
+
+          <div class="step-card reveal">
+            <span class="step-num mono">STEP 04</span>
+            <h3>Clean Handoff</h3>
+            <p>You keep every Terraform module, Python script, SQL query, and runbook — plus a walkthrough so your internal team owns it.</p>
+          </div>
+        </div>
       </div>
     </section>
 
-    <!-- ============ CONTACT ============ -->
-    <section id="contact" class="section contact">
-      <div class="section-head reveal">
-        <span class="sec-index mono">05 / CONTACT</span>
-        <h2 class="sec-title">Let's build something<br /><em class="grad-text">efficient</em></h2>
-      </div>
-      <p class="contact-lede reveal">Open to conversations about cloud platforms, FinOps, data engineering and everything in between.</p>
-      <a class="contact-email reveal" href="mailto:muntean.andrei_emil@outlook.com">
-        <span>muntean.andrei_emil@outlook.com</span><span class="pc-arrow" aria-hidden="true">↗</span>
-      </a>
-      <div class="contact-actions reveal">
-        <a class="btn btn-primary magnetic" href="https://www.linkedin.com/in/andrei-emil-muntean-731001205/" target="_blank" rel="noopener">LinkedIn ↗</a>
-        <a class="btn btn-ghost magnetic" href="https://github.com/MunteanAndrei" target="_blank" rel="noopener">GitHub ↗</a>
-        <a class="btn btn-ghost magnetic" href="assets/Andrei-Emil_Muntean_CV.pdf" download>Download CV ↓</a>
+    <!-- ============ 04 / BACKGROUND & CAPABILITIES ============ -->
+    <section id="background" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="sec-kicker mono">04 / Background &amp; Stack</span>
+            <h2 class="sec-title">Engineering depth meets cloud economics.</h2>
+          </div>
+        </div>
+
+        <div class="bg-layout">
+          <aside class="profile-card reveal">
+            <div class="portrait-box">
+              <img src="assets/img/portrait.png" alt="Andrei-Emil Muntean" width="360" height="360" loading="lazy" />
+            </div>
+            <div class="profile-meta">
+              <div class="profile-name">Andrei-Emil Muntean</div>
+              <div class="profile-role">Cloud Platform, FinOps &amp; Data Engineer</div>
+              <div class="profile-facts mono">
+                <span>Base: Timișoara, Romania (EET / UTC+2)</span>
+                <span>Education: MSc Data Engineering (UPT)</span>
+                <span>Focus: AWS · Azure · FinOps · AI/Data</span>
+              </div>
+            </div>
+          </aside>
+
+          <div>
+            <p class="bg-bio reveal">
+              With <strong>4+ years of hands-on IT experience</strong> spanning carrier-grade IP networking, test automation, serverless AWS data engineering, and enterprise multi-cloud FinOps, I bridge the gap between what engineering builds and what finance actually sees on the invoice.
+            </p>
+
+            <div class="career-list reveal">
+              <div class="career-row">
+                <span class="career-period mono">2026 — Present</span>
+                <div>
+                  <h3 class="career-title">Cloud Platform Engineer (FinOps)</h3>
+                  <p class="career-org mono">Central Cloud Platform · Multi-Account AWS &amp; Azure</p>
+                  <p class="career-summary">Consumption-based cost allocation &amp; chargeback for shared cloud costs, FOCUS cost/usage data workflows, FinOps Foundation maturity assessments, and base multi-account platform provisioning.</p>
+                </div>
+              </div>
+
+              <div class="career-row">
+                <span class="career-period mono">2024 — 2026</span>
+                <div>
+                  <h3 class="career-title">Data &amp; Automation Engineer</h3>
+                  <p class="career-org mono">Cognizant Mobility · Automotive OEM Programs</p>
+                  <p class="career-summary">Architected cross-account AWS data pipelines (Graph API, Lambda, S3, Glue, Athena, QuickSight), Terraform IaC, GitHub Actions CI/CD quality gates, S3 scan-cost optimization, and Playwright/pytest E2E suites.</p>
+                </div>
+              </div>
+
+              <div class="career-row">
+                <span class="career-period mono">2022 — 2024</span>
+                <div>
+                  <h3 class="career-title">IP Networking Engineer (Part-Time)</h3>
+                  <p class="career-org mono">Nokia · Routing &amp; Telecom Infrastructure</p>
+                  <p class="career-summary">Core IP routing (IS-IS, MPLS), network architecture and university infrastructure deployments; earned Nokia NRS1 and Huawei HCIA-Datacom certifications.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="creds-strip reveal mono">
+              <span class="cred-item">MSc Data Engineering · Politehnica Timișoara (2026)</span>
+              <span class="cred-item">BSc Electronics, Telecom &amp; IT · EN (2024)</span>
+              <span class="cred-item">Nokia NRS1 Certified</span>
+              <span class="cred-item">Huawei HCIA-Datacom</span>
+            </div>
+
+            <div class="cap-grid reveal">
+              <div class="cap-box">
+                <h4 class="mono">FinOps &amp; Cloud Economics</h4>
+                <p>FinOps Foundation Framework, Maturity Assessments, Consumption-Based Cost Allocation, Chargeback &amp; Showback, FOCUS Specification, Athena/S3 Cost Optimization.</p>
+              </div>
+              <div class="cap-box">
+                <h4 class="mono">Cloud &amp; Infrastructure</h4>
+                <p>AWS (S3, Glue, Athena, Lambda, QuickSight, IAM, Cross-Account), Azure, GCP (Cloud Run, Firestore, Scheduler), Terraform (IaC), GitHub Actions CI/CD, Docker, Linux.</p>
+              </div>
+              <div class="cap-box">
+                <h4 class="mono">Data Engineering &amp; BI</h4>
+                <p>Python (pandas, PySpark), SQL, ETL Pipelines, Data Modeling, S3 Partitioning, Parquet, Apache Iceberg, Apache Spark, BigQuery, Microsoft Graph API, QuickSight, Power BI, Grafana.</p>
+              </div>
+              <div class="cap-box">
+                <h4 class="mono">Applied AI, ML &amp; Backend</h4>
+                <p>PyTorch (GRU/RNN, CNN), XGBoost, scikit-learn, FastAPI, Flask, Supabase, Playwright &amp; pytest E2E Automation, MQTT / Time-Series Telemetry.</p>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
-    <footer class="footer mono">
-      <span>© <span id="year">2026</span> Andrei-Emil Muntean</span>
-      <span class="dim">Timișoara, Romania · 45.75°N 21.23°E</span>
-    </footer>
+    <!-- ============ 05 / CONTACT ============ -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-copy reveal">
+            <span class="sec-kicker mono">05 / Start a Conversation</span>
+            <h2>Let's make your cloud spend predictable.</h2>
+            <p class="contact-lede">
+              Taking on select fixed-scope B2B audits, serverless data pipelines, and applied AI/cloud engagements. Reply within 1 business day.
+            </p>
+
+            <div class="booking-box">
+              <div class="booking-box-title">Prefer a quick live walkthrough?</div>
+              <p>Book a 15-minute discovery call to discuss your AWS/Azure footprint, FinOps visibility gaps, or automation goal.</p>
+              <a id="contactBookBtn" class="btn btn-accent" href="https://cal.com/muntean-andrei/15min" target="_blank" rel="noopener" data-booking-link>Book a 15-min call ↗</a>
+            </div>
+
+            <div class="direct-links">
+              <div class="direct-row">
+                <div>
+                  <span class="direct-row-label mono">Direct Email</span>
+                  <a class="direct-row-val" href="mailto:muntean.andrei_emil@outlook.com">muntean.andrei_emil@outlook.com</a>
+                </div>
+                <button type="button" class="copy-btn mono" id="copyEmailBtn" data-email="muntean.andrei_emil@outlook.com">Copy</button>
+              </div>
+            </div>
+
+            <div class="channel-links">
+              <a class="btn btn-ghost btn-sm" href="https://www.linkedin.com/in/andrei-emil-muntean-731001205/" target="_blank" rel="noopener">LinkedIn ↗</a>
+              <a class="btn btn-ghost btn-sm" href="https://github.com/MunteanAndrei" target="_blank" rel="noopener">GitHub ↗</a>
+              <a class="btn btn-ghost btn-sm" href="assets/Andrei-Emil_Muntean_CV.pdf" download>Download CV ↓</a>
+            </div>
+          </div>
+
+          <div class="form-panel reveal">
+            <h3>Send a short project brief</h3>
+            <p class="form-sub">Share 2–3 lines of context and I'll reply with initial thoughts and next steps.</p>
+
+            <form id="inquiryForm" class="inquiry-form" novalidate>
+              <div class="form-row-2">
+                <div class="field">
+                  <label for="inqName">Your name *</label>
+                  <input id="inqName" name="name" type="text" required autocomplete="name" placeholder="Alex Popescu" />
+                </div>
+                <div class="field">
+                  <label for="inqEmail">Work email *</label>
+                  <input id="inqEmail" name="email" type="email" required autocomplete="email" placeholder="alex@company.com" />
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="inqService">Focus area</label>
+                <select id="inqService" name="service">
+                  <option value="Cloud Cost & FinOps Audit">Cloud Cost &amp; FinOps Audit</option>
+                  <option value="Cloud Data Pipeline & Automation">Cloud Data Pipeline &amp; Automation</option>
+                  <option value="Applied AI & Cloud Engineering">Applied AI &amp; Cloud Engineering</option>
+                  <option value="Advisory / Other B2B Engagement">Advisory / Other B2B Engagement</option>
+                </select>
+              </div>
+
+              <div class="form-row-2">
+                <div class="field">
+                  <label for="inqCompany">Company &amp; role (optional)</label>
+                  <input id="inqCompany" name="company" type="text" autocomplete="organization" placeholder="Acme SaaS — CTO / VP Eng" />
+                </div>
+                <div class="field">
+                  <label for="inqSpend">Monthly cloud spend (optional)</label>
+                  <select id="inqSpend" name="spend">
+                    <option value="Not specified">Select range…</option>
+                    <option value="Under €10k / mo">Under €10k / mo</option>
+                    <option value="€10k – €50k / mo">€10k – €50k / mo</option>
+                    <option value="€50k – €150k / mo">€50k – €150k / mo</option>
+                    <option value="€150k+ / mo">€150k+ / mo</option>
+                    <option value="New build / N/A">New build / N/A</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="inqMessage">What are you trying to solve? *</label>
+                <textarea id="inqMessage" name="message" required placeholder="e.g. We spend ~€45k/mo across 6 AWS accounts, have limited cost attribution by team, and want a FinOps audit + FOCUS chargeback setup."></textarea>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" id="inqSubmitBtn" class="btn btn-primary">Send inquiry →</button>
+                <span class="form-sla mono">NDA-ready · Direct reply within 24h</span>
+              </div>
+
+              <div id="formStatus" class="form-status" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 
-  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+  <footer class="footer">
+    <div class="container footer-inner mono">
+      <span>© <span id="year">2026</span> Andrei-Emil Muntean · Timișoara, Romania</span>
+      <div class="footer-links">
+        <a href="#services">Services</a>
+        <a href="#work">Case Studies</a>
+        <a href="https://www.linkedin.com/in/andrei-emil-muntean-731001205/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/MunteanAndrei" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
   <script src="js/main.js"></script>
-  <script type="module" src="js/webgl.js"></script>
 </body>
 </html>
